@@ -114,7 +114,7 @@ Before opening it to large-scale public traffic:
 ## Project structure
 
 ```text
-picktogether-repo/
+pick-together/
   server.js          # Node.js HTTP server, JSON API, persistence; serves dist/
   index.html         # Vite entry
   src/app/           # Providers, routing, global styles
